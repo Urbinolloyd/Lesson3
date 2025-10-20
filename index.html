@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Writing Workshop - The 5 Cs &amp; Grammar Essentials</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="presentation-container">
+        <!-- Header -->
+        <header class="presentation-header">
+            <div class="header-content">
+                <h1>Academic Writing Workshop</h1>
+                <div class="header-controls">
+                    <div class="slide-counter">
+                        <span id="currentSlide">1</span> / <span id="totalSlides">20</span>
+                    </div>
+                    <div class="timer" id="timer">00:00</div>
+                    <button class="btn btn--sm" id="fullscreenBtn">Fullscreen</button>
+                    <button class="btn btn--sm" id="printBtn">Print</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Progress Bar -->
+        <div class="progress-bar">
+            <div class="progress-fill" id="progressFill"></div>
+        </div>
+
+        <!-- Main Presentation Area -->
+        <main class="presentation-main">
+            <!-- Slide 1: Title Slide -->
+            <div class="slide active" data-slide="1">
+                <div class="slide-content title-slide">
+                    <h1>Academic Writing Workshop</h1>
+                    <h2>The 5 Cs &amp; Grammar Essentials</h2>
+                    <p class="session-info">Session 1 of 2</p>
+                    <div class="slide-footer">
+                        <p>Professional Communication &amp; Writing Skills</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2: The 5 Cs Overview -->
+            <div class="slide" data-slide="2">
+                <div class="slide-content">
+                    <h1>The 5 Cs of Academic Writing</h1>
+                    <div class="five-cs-grid">
+                        <div class="c-item" style="background-color: var(--color-bg-1);">
+                            <h3>Correct</h3>
+                            <p>Use proper grammar, punctuation, and spelling</p>
+                        </div>
+                        <div class="c-item" style="background-color: var(--color-bg-2);">
+                            <h3>Clear</h3>
+                            <p>Express ideas simply and directly</p>
+                        </div>
+                        <div class="c-item" style="background-color: var(--color-bg-3);">
+                            <h3>Concise</h3>
+                            <p>Avoid unnecessary words or repetition</p>
+                        </div>
+                        <div class="c-item" style="background-color: var(--color-bg-4);">
+                            <h3>Coherent</h3>
+                            <p>Ensure logical flow and connection between ideas</p>
+                        </div>
+                        <div class="c-item" style="background-color: var(--color-bg-5);">
+                            <h3>Complete</h3>
+                            <p>Provide all necessary information for understanding</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: Grammar Focus - Articles -->
+            <div class="slide" data-slide="3">
+                <div class="slide-content">
+                    <h1>Grammar Focus: Articles</h1>
+                    <div class="grammar-rules">
+                        <div class="rule-box">
+                            <h3>Use "a" or "an" for non-specific singular nouns</h3>
+                            <ul>
+                                <li><strong>A</strong> researcher conducted the study</li>
+                                <li><strong>An</strong> experiment was designed</li>
+                            </ul>
+                        </div>
+                        <div class="rule-box">
+                            <h3>Use "the" for specific nouns</h3>
+                            <ul>
+                                <li><strong>The</strong> results were significant</li>
+                                <li><strong>The</strong> data supports our hypothesis</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Grammar Focus - Subject-Verb Agreement -->
+            <div class="slide" data-slide="4">
+                <div class="slide-content">
+                    <h1>Grammar Focus: Subject-Verb Agreement</h1>
+                    <div class="grammar-rules">
+                        <div class="rule-box">
+                            <h3>The verb must agree in number with its subject</h3>
+                            <p>This applies even in long or complex sentences</p>
+                        </div>
+                        <div class="examples-grid">
+                            <div class="example correct">
+                                <h4>✓ Correct Examples</h4>
+                                <ul>
+                                    <li>The results <strong>show</strong>... (plural)</li>
+                                    <li>The data <strong>indicates</strong>... (singular)</li>
+                                    <li>The team <strong>has</strong> completed... (collective singular)</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Quick Check Activity -->
+            <div class="slide" data-slide="5">
+                <div class="slide-content">
+                    <h1>Quick Check Activity</h1>
+                    <div class="activity-box">
+                        <h3>Can you spot the error?</h3>
+                        <div class="error-sentence">
+                            "The results of experiment shows a significant increase."
+                        </div>
+                        <p>Take a moment to identify and correct the error</p>
+                        <button class="btn btn--primary reveal-answer" data-answer="quick-check-1">Click to reveal the answer</button>
+                        <div class="answer hidden" id="quick-check-1">
+                            <h4>✓ Correction:</h4>
+                            <p class="correction">"The results of <strong>THE</strong> experiment <strong>SHOW</strong> a significant increase."</p>
+                            <p class="explanation">Two errors: Missing article "the" before "experiment" and subject-verb disagreement ("results" is plural, so use "show" not "shows")</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Error Identification Instructions -->
+            <div class="slide" data-slide="6">
+                <div class="slide-content">
+                    <h1>Error Identification: Instructions</h1>
+                    <div class="instructions-box">
+                        <h3>Practice Activity Guidelines</h3>
+                        <ol>
+                            <li>Read each sentence below</li>
+                            <li>Identify and correct the article or subject-verb agreement error</li>
+                            <li>Discuss your correction with a partner</li>
+                            <li>Write your reasoning</li>
+                        </ol>
+                        <p class="note">We'll work through examples together</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 7: Article Errors Practice -->
+            <div class="slide" data-slide="7">
+                <div class="slide-content">
+                    <h1>Practice: Article Errors</h1>
+                    <div class="practice-container">
+                        <div class="error-item">
+                            <div class="error-text">"Researchers developed new method for analyzing data."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="article-1">Show Correction</button>
+                            <div class="answer hidden" id="article-1">
+                                <div class="correction">"Researchers developed <strong>A</strong> new method for analyzing data."</div>
+                            </div>
+                        </div>
+                        <div class="error-item">
+                            <div class="error-text">"A experiment was conducted to test the hypothesis."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="article-2">Show Correction</button>
+                            <div class="answer hidden" id="article-2">
+                                <div class="correction">"<strong>AN</strong> experiment was conducted to test the hypothesis."</div>
+                            </div>
+                        </div>
+                        <div class="error-item">
+                            <div class="error-text">"Team used innovative approach to solve problem."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="article-3">Show Correction</button>
+                            <div class="answer hidden" id="article-3">
+                                <div class="correction">"<strong>THE</strong> team used <strong>AN</strong> innovative approach to solve <strong>THE</strong> problem."</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Subject-Verb Agreement Errors -->
+            <div class="slide" data-slide="8">
+                <div class="slide-content">
+                    <h1>Practice: Subject-Verb Agreement Errors</h1>
+                    <div class="practice-container">
+                        <div class="error-item">
+                            <div class="error-text">"The results shows a significant difference."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="verb-1">Show Correction</button>
+                            <div class="answer hidden" id="verb-1">
+                                <div class="correction">"The results <strong>SHOW</strong> a significant difference."</div>
+                            </div>
+                        </div>
+                        <div class="error-item">
+                            <div class="error-text">"The team have completed the experiment."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="verb-2">Show Correction</button>
+                            <div class="answer hidden" id="verb-2">
+                                <div class="correction">"The team <strong>HAS</strong> completed the experiment."</div>
+                            </div>
+                        </div>
+                        <div class="error-item">
+                            <div class="error-text">"The experiment require careful planning."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="verb-3">Show Correction</button>
+                            <div class="answer hidden" id="verb-3">
+                                <div class="correction">"The experiment <strong>REQUIRES</strong> careful planning."</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Mixed Errors -->
+            <div class="slide" data-slide="9">
+                <div class="slide-content">
+                    <h1>Practice: Mixed Errors</h1>
+                    <div class="practice-container">
+                        <div class="error-item">
+                            <div class="error-text">"A researchers was able to identify the problem."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="mixed-1">Show Correction</button>
+                            <div class="answer hidden" id="mixed-1">
+                                <div class="correction">"<strong>THE</strong> researchers <strong>WERE</strong> able to identify the problem."</div>
+                            </div>
+                        </div>
+                        <div class="error-item">
+                            <div class="error-text">"The study show that a solution exist."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="mixed-2">Show Correction</button>
+                            <div class="answer hidden" id="mixed-2">
+                                <div class="correction">"The study <strong>SHOWS</strong> that a solution <strong>EXISTS</strong>."</div>
+                            </div>
+                        </div>
+                        <div class="error-item">
+                            <div class="error-text">"A data were collected from the experiment."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="mixed-3">Show Correction</button>
+                            <div class="answer hidden" id="mixed-3">
+                                <div class="correction">"<strong>THE</strong> data <strong>WERE</strong> collected from the experiment."</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Conciseness Introduction -->
+            <div class="slide" data-slide="10">
+                <div class="slide-content">
+                    <h1>Conciseness Drill</h1>
+                    <div class="conciseness-intro">
+                        <h3>Goal: Remove unnecessary words and replace vague phrases</h3>
+                        <div class="example-transformation">
+                            <div class="before">
+                                <h4>❌ Wordy:</h4>
+                                <p>"There are a lot of different factors that can have an effect on the results."</p>
+                            </div>
+                            <div class="after">
+                                <h4>✓ Concise:</h4>
+                                <p>"Various factors can affect the results."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Conciseness Practice Level 1 -->
+            <div class="slide" data-slide="11">
+                <div class="slide-content">
+                    <h1>Conciseness Practice: Level 1</h1>
+                    <div class="conciseness-container">
+                        <div class="concise-item">
+                            <div class="wordy">"There are many different kinds of data that can be used in the experiment."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="concise-1">Show Concise Version</button>
+                            <div class="answer hidden" id="concise-1">
+                                <div class="concise-version">"Various data types can be used in the experiment."</div>
+                            </div>
+                        </div>
+                        <div class="concise-item">
+                            <div class="wordy">"It is important to note that the results were very surprising."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="concise-2">Show Concise Version</button>
+                            <div class="answer hidden" id="concise-2">
+                                <div class="concise-version">"The results were surprising."</div>
+                            </div>
+                        </div>
+                        <div class="concise-item">
+                            <div class="wordy">"The study was conducted in order to find out what happens when the temperature changes."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="concise-3">Show Concise Version</button>
+                            <div class="answer hidden" id="concise-3">
+                                <div class="concise-version">"The study examined temperature change effects."</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: Conciseness Tips -->
+            <div class="slide" data-slide="12">
+                <div class="slide-content">
+                    <h1>Conciseness Tips</h1>
+                    <div class="tips-container">
+                        <h3>Look for these wordy phrases and replace them:</h3>
+                        <div class="tips-grid">
+                            <div class="tip-item">
+                                <div class="phrase-replace">
+                                    <span class="wordy-phrase">"in order to"</span>
+                                    <span class="arrow">→</span>
+                                    <span class="concise-phrase">"to"</span>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="phrase-replace">
+                                    <span class="wordy-phrase">"due to the fact that"</span>
+                                    <span class="arrow">→</span>
+                                    <span class="concise-phrase">"because"</span>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="phrase-replace">
+                                    <span class="wordy-phrase">"it is important to note"</span>
+                                    <span class="arrow">→</span>
+                                    <span class="concise-phrase">"notably"</span>
+                                </div>
+                            </div>
+                            <div class="tip-item">
+                                <div class="phrase-replace">
+                                    <span class="wordy-phrase">"a lot of"</span>
+                                    <span class="arrow">→</span>
+                                    <span class="concise-phrase">"many" or "much"</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="tip-note">Try to keep the essential meaning while making the sentence shorter and clearer.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SESSION 2 STARTS -->
+
+            <!-- Slide 13: Session 2 Title -->
+            <div class="slide" data-slide="13">
+                <div class="slide-content title-slide">
+                    <h1>Session 2</h1>
+                    <h2>Depersonalization &amp; Nominalization</h2>
+                    <p class="session-info">Advanced Academic Writing Techniques</p>
+                    <div class="slide-footer">
+                        <p>Professional Communication &amp; Writing Skills</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Depersonalization Introduction -->
+            <div class="slide" data-slide="14">
+                <div class="slide-content">
+                    <h1>Depersonalization</h1>
+                    <div class="technique-explanation">
+                        <h3>Use passive voice or impersonal constructions to remove the writer from the sentence</h3>
+                        <div class="transformation-examples">
+                            <div class="transformation">
+                                <div class="before">
+                                    <h4>Personal:</h4>
+                                    <p>"We measured the temperature"</p>
+                                </div>
+                                <div class="arrow">→</div>
+                                <div class="after">
+                                    <h4>Depersonalized:</h4>
+                                    <p>"The temperature was measured"</p>
+                                </div>
+                            </div>
+                            <div class="transformation">
+                                <div class="before">
+                                    <h4>Personal:</h4>
+                                    <p>"We assume the process is stable"</p>
+                                </div>
+                                <div class="arrow">→</div>
+                                <div class="after">
+                                    <h4>Impersonal:</h4>
+                                    <p>"It is assumed that the process is stable"</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 15: Nominalization Introduction -->
+            <div class="slide" data-slide="15">
+                <div class="slide-content">
+                    <h1>Nominalization</h1>
+                    <div class="technique-explanation">
+                        <h3>Turn verbs into nouns to create a more formal, academic tone</h3>
+                        <div class="transformation-examples">
+                            <div class="transformation">
+                                <div class="before">
+                                    <h4>Verbal:</h4>
+                                    <p>"We analyzed the data"</p>
+                                </div>
+                                <div class="arrow">→</div>
+                                <div class="after">
+                                    <h4>Nominalized:</h4>
+                                    <p>"The analysis of the data..."</p>
+                                </div>
+                            </div>
+                            <div class="transformation">
+                                <div class="before">
+                                    <h4>Verbal:</h4>
+                                    <p>"The team decided to implement..."</p>
+                                </div>
+                                <div class="arrow">→</div>
+                                <div class="after">
+                                    <h4>Nominalized:</h4>
+                                    <p>"The team's decision to implement..."</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 16: Transformation Practice -->
+            <div class="slide" data-slide="16">
+                <div class="slide-content">
+                    <h1>Transformation Practice</h1>
+                    <div class="practice-container">
+                        <div class="transform-item">
+                            <div class="original">"We developed a new algorithm."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="transform-1">Show Transformation</button>
+                            <div class="answer hidden" id="transform-1">
+                                <div class="transformed">"A new algorithm was developed."</div>
+                            </div>
+                        </div>
+                        <div class="transform-item">
+                            <div class="original">"We tested the hypothesis using several methods."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="transform-2">Show Transformation</button>
+                            <div class="answer hidden" id="transform-2">
+                                <div class="transformed">"The hypothesis was tested using several methods."</div>
+                            </div>
+                        </div>
+                        <div class="transform-item">
+                            <div class="original">"We observed significant changes in the data."</div>
+                            <button class="btn btn--sm reveal-answer" data-answer="transform-3">Show Transformation</button>
+                            <div class="answer hidden" id="transform-3">
+                                <div class="transformed">"Significant changes were observed in the data."</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 17: Technical Definitions Introduction -->
+            <div class="slide" data-slide="17">
+                <div class="slide-content">
+                    <h1>Writing Technical Definitions</h1>
+                    <div class="definition-guidelines">
+                        <h3>Guidelines for Academic Definitions</h3>
+                        <ul>
+                            <li>Use clear, concise, and depersonalized language</li>
+                            <li>Apply passive or nominalized constructions</li>
+                            <li>Follow the 5 Cs principles</li>
+                            <li>Provide complete information for understanding</li>
+                        </ul>
+                        <div class="definition-example">
+                            <h4>Example Definition:</h4>
+                            <p class="definition-text">"Machine learning is a field of artificial intelligence that enables systems to learn from data and improve performance without explicit programming."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 18: Example Definitions -->
+            <div class="slide" data-slide="18">
+                <div class="slide-content">
+                    <h1>Example Definitions</h1>
+                    <div class="definitions-container">
+                        <div class="definition-item">
+                            <h3>Artificial Intelligence (AI)</h3>
+                            <p>"Artificial intelligence is defined as the development of computer systems that are able to perform tasks typically requiring human intelligence, such as learning, reasoning, and problem-solving."</p>
+                        </div>
+                        <div class="definition-item">
+                            <h3>Deep Learning</h3>
+                            <p>"Deep learning refers to a subset of machine learning in which neural networks with multiple layers are used to model complex patterns in large amounts of data."</p>
+                        </div>
+                        <div class="definition-item">
+                            <h3>Natural Language Processing (NLP)</h3>
+                            <p>"Natural language processing is the field of artificial intelligence concerned with enabling computers to understand, interpret, and generate human language."</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 19: Sentence Starters and Builders -->
+            <div class="slide" data-slide="19">
+                <div class="slide-content">
+                    <h1>Sentence Starters &amp; Builders</h1>
+                    <div class="starters-builders">
+                        <div class="starters-section">
+                            <h3>Definition Starters:</h3>
+                            <ul>
+                                <li>"___ is defined as..."</li>
+                                <li>"___ refers to..."</li>
+                                <li>"The process of ___ involves..."</li>
+                                <li>"___ is a method used to..."</li>
+                                <li>"___ can be described as..."</li>
+                                <li>"___ is characterized by..."</li>
+                            </ul>
+                        </div>
+                        <div class="builders-section">
+                            <h3>Sentence Builders:</h3>
+                            <ul>
+                                <li>"...in which..."</li>
+                                <li>"...that enables..."</li>
+                                <li>"...used for..."</li>
+                                <li>"...with the aim of..."</li>
+                                <li>"...by means of..."</li>
+                                <li>"...to achieve..."</li>
+                                <li>"...allowing for..."</li>
+                                <li>"...based on..."</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 20: Summary and Next Steps -->
+            <div class="slide" data-slide="20">
+                <div class="slide-content title-slide">
+                    <h1>Workshop Summary</h1>
+                    <div class="summary-content">
+                        <div class="session-summary">
+                            <h3>Session 1: The 5 Cs &amp; Grammar</h3>
+                            <ul>
+                                <li>Correct, Clear, Concise, Coherent, Complete</li>
+                                <li>Articles and Subject-Verb Agreement</li>
+                                <li>Error identification and correction</li>
+                                <li>Conciseness techniques</li>
+                            </ul>
+                        </div>
+                        <div class="session-summary">
+                            <h3>Session 2: Advanced Techniques</h3>
+                            <ul>
+                                <li>Depersonalization strategies</li>
+                                <li>Nominalization for formal tone</li>
+                                <li>Technical definition writing</li>
+                                <li>Academic sentence structures</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="slide-footer">
+                        <p>Continue practicing these skills in your academic writing!</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- Navigation Controls -->
+        <nav class="presentation-nav">
+            <button class="btn btn--primary nav-btn" id="prevBtn" disabled>← Previous</button>
+            <div class="slide-jump">
+                <select id="slideSelect" class="form-control">
+                    <option value="1">1. Title</option>
+                    <option value="2">2. The 5 Cs</option>
+                    <option value="3">3. Articles</option>
+                    <option value="4">4. Subject-Verb Agreement</option>
+                    <option value="5">5. Quick Check</option>
+                    <option value="6">6. Instructions</option>
+                    <option value="7">7. Article Errors</option>
+                    <option value="8">8. Verb Errors</option>
+                    <option value="9">9. Mixed Errors</option>
+                    <option value="10">10. Conciseness Intro</option>
+                    <option value="11">11. Conciseness Practice</option>
+                    <option value="12">12. Conciseness Tips</option>
+                    <option value="13">13. Session 2 Title</option>
+                    <option value="14">14. Depersonalization</option>
+                    <option value="15">15. Nominalization</option>
+                    <option value="16">16. Transformation Practice</option>
+                    <option value="17">17. Technical Definitions</option>
+                    <option value="18">18. Example Definitions</option>
+                    <option value="19">19. Sentence Tools</option>
+                    <option value="20">20. Summary</option>
+                </select>
+            </div>
+            <button class="btn btn--primary nav-btn" id="nextBtn">Next →</button>
+        </nav>
+
+        <!-- Notes Section (for instructor) -->
+        <div class="notes-section hidden" id="notesSection">
+            <h3>Instructor Notes</h3>
+            <div class="notes-content">
+                <textarea class="form-control" placeholder="Add your notes for this slide..."></textarea>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
